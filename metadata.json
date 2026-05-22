@@ -1,0 +1,6 @@
+{
+  "name": "Local Note",
+  "description": "An elegant, minimalist, and distraction-free notepad to jot down thoughts, make list drafts, and search ideas quickly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
